@@ -2,7 +2,7 @@
 
 ## 👩‍💻 Author
 *Haleema Sadiya*  
-Final Year CSE Student (Batch 2025)  
+CSE graduate (Batch 2025)  
 Aspiring Software Developer | Core Java • OOP • DSA | Passionate about ML in Healthcare
 
 ---
